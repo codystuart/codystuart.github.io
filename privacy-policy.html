@@ -17,12 +17,14 @@
 </head>
 <body>
 <h1>Operation: Slingshot — Privacy Policy</h1>
-<p class="eff">Effective date: December 24, 2026 · Package: <code>com.slingshot.game</code></p>
+<p class="eff">Effective date: December 27, 2026 · Package: <code>com.slingshot.game</code></p>
 
 <h2>1. The short version</h2>
 <p>Operation: Slingshot is a single-player, offline puzzle game. <strong>The game itself does not
 collect, store, transmit, or share any personal data.</strong> There are no accounts, no analytics
-SDKs, no advertising, and no crash-reporting service operated by the developer.</p>
+SDKs, and no crash-reporting service operated by the developer. Two Google services are involved:
+<strong>Play Billing</strong> processes the optional one-time Pro purchase (§3), and
+<strong>Google AdMob</strong> serves optional ads under a consent flow (§4).</p>
 
 <h2>2. Data the game stores</h2>
 <p>Your game progress, unlockables, and settings are stored only in a private database on your own
@@ -35,18 +37,41 @@ information under the <a href="https://payments.google.com/payments/Home">Google
 Policy</a>; the developer never sees or stores your payment method, billing address, or purchase
 identity. Purchase entitlements are verified through Google Play when the game starts.</p>
 <p>The Play Billing library may transmit <em>usage diagnostics</em> (for example, billing-service
-events) to Google so the purchase flow can operate. This is the only network activity the app's
-manifest permits. The developer receives none of this data.</p>
+events) to Google so the purchase flow can operate. The developer receives none of this data.</p>
 
-<h2>4. Children</h2>
-<p>The game is not directed to children under 13 and collects no data from anyone, including
-children.</p>
+<h2>4. Advertising</h2>
+<p>The game shows <strong>optional</strong> ads served by <strong>Google AdMob</strong> (Google
+Mobile Ads SDK):</p>
+<ul>
+  <li><strong>Rewarded ads</strong> — only when you choose to watch one (extra shot, endless
+    revive, or 2× currency). If an ad is unavailable, the offer is skipped and nothing is granted.</li>
+  <li><strong>Interstitial ads</strong> — shown occasionally between campaign levels. The one-time
+    Pro unlock removes interstitial ads entirely; rewarded ads always remain optional.</li>
+</ul>
+<p><strong>Consent.</strong> In regions where it is required (EEA/GDPR, United Kingdom,
+Switzerland, and US state privacy laws), the game presents Google's consent form
+(UMP&nbsp;— User Messaging Platform) on first launch, and you can revisit or change your choices
+any time under <em>Settings → Ad Privacy Options</em>. Without valid consent, no ads are served.</p>
+<p><strong>What AdMob processes.</strong> To serve and measure ads, Google collects and processes
+data such as your advertising ID, device and app information, approximate location (derived from
+IP address), and ad-interaction data, under the
+<a href="https://policies.google.com/technologies/ads">Google advertising policies</a> and
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The developer does not
+receive personally identifiable information from ad delivery; AdMob reporting to the developer is
+aggregated. You can reset or limit ad tracking in your device settings at any time.</p>
+<p>These ad deliveries, together with the billing diagnostics in §3, are the only network activity
+the app's manifest permits.</p>
 
-<h2>5. Changes to this policy</h2>
+<h2>5. Children</h2>
+<p>The game is not directed to children under 13 (Play target-audience declaration: 13+). The
+game itself collects no data from anyone, including children; where consent is required for ads,
+the UMP flow above applies.</p>
+
+<h2>6. Changes to this policy</h2>
 <p>If this policy changes, an updated version will be published at this URL with a new effective
 date.</p>
 
-<h2>6. Contact</h2>
+<h2>7. Contact</h2>
 <p>Questions about this policy: <a href="mailto:codystuart1996@gmail.com">codystuart1996@gmail.com</a></p>
 
 <footer>Operation: Slingshot · developed by Cody Stuart · this policy covers the Android app
